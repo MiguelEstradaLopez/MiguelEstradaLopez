@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Miguel Ángel Estrada López — Full Stack Developer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:0891b2&height=220&section=header&text=Miguel%20Estrada&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Systems%20%26%20Automation&descAlignY=62&descSize=17"/>
+<img width="100%" alt="Miguel Estrada — Full Stack Developer" src="./assets/profile-banner.svg"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Miguel%20Estrada-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miguel-%C3%A1ngel-estrada-l%C3%B3pez/)
 ![Location](https://img.shields.io/badge/Colombia-0d1117?style=for-the-badge)
@@ -29,7 +29,7 @@ Desarrollador Full Stack y tecnólogo en Análisis y Desarrollo de Software. Tra
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-B59B00?style=for-the-badge&logo=javascript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white)
-![Deluge](https://img.shields.io/badge/Deluge-B91C1C?style=for-the-badge&logo=zoho&logoColor=white)
+![Deluge](https://img.shields.io/badge/Deluge-B91C1C?style=for-the-badge)
 
 **Application development**
 
@@ -51,12 +51,32 @@ Desarrollador Full Stack y tecnólogo en Análisis y Desarrollo de Software. Tra
 **Cloud & enterprise integrations**
 
 ![AWS Lambda](https://img.shields.io/badge/AWS%20Lambda-C76B00?style=for-the-badge&logo=awslambda&logoColor=white)
-![Zoho Catalyst](https://img.shields.io/badge/Zoho%20Catalyst-B91C1C?style=for-the-badge&logo=zoho&logoColor=white)
-![Zoho CRM Plus](https://img.shields.io/badge/Zoho%20CRM%20Plus-B91C1C?style=for-the-badge&logo=zoho&logoColor=white)
+![Catalyst by Zoho](https://img.shields.io/badge/Catalyst%20by%20Zoho-0891b2?style=for-the-badge)
+![Zoho CRM Plus](https://img.shields.io/badge/Zoho%20CRM%20Plus-B91C1C?style=for-the-badge)
 
 Zoho Desk · SalesIQ · Marketing Automation · REST APIs · Scheduled functions
 
-## 03 / Selected projects
+## 03 / Cloud engineering · Catalyst by Zoho
+
+> My primary cloud development platform for enterprise solutions.
+
+| Capability | Practical experience |
+| --- | --- |
+| **Serverless Functions** | Backend development, integrations and function optimization |
+| **Cron** | Scheduled jobs and business process automation |
+| **Slate** | Frontend application deployment |
+| **Cloud operations** | Deployment, configuration adjustments and resource optimization |
+| **Systems integration** | Connecting enterprise services, AI workflows and administrative interfaces |
+
+[Explore Catalyst](https://catalyst.zoho.com/)
+
+**Enterprise engineering**
+
+![CRM Plus](https://img.shields.io/badge/CRM%20Plus-2563eb?style=for-the-badge) ![Desk](https://img.shields.io/badge/Desk-16a34a?style=for-the-badge) ![SalesIQ](https://img.shields.io/badge/SalesIQ-0891b2?style=for-the-badge) ![Marketing Automation](https://img.shields.io/badge/Marketing%20Automation-c2410c?style=for-the-badge)
+
+CRM migration, customer service workflows, conversational automation and centralized business integrations.
+
+## 04 / Selected projects
 
 <table>
 <tr>
@@ -89,7 +109,7 @@ Modpack y núcleo personalizado en desarrollo.
 </tr>
 </table>
 
-## 04 / Professional focus
+## 05 / Professional focus
 
 ```text
 APPLICATIONS       Full Stack development & modernization
@@ -100,7 +120,7 @@ NEXT CHAPTER       Software architecture & DevSecOps
 
 **Currently learning:** Kubernetes · Terraform · Rust · .NET · Secure software architecture
 
-## 05 / Education
+## 06 / Education
 
 | Year | Qualification |
 | :--- | :--- |
@@ -112,6 +132,6 @@ NEXT CHAPTER       Software architecture & DevSecOps
 
 <div align="center">
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:164e63,100:0891b2&height=100&section=footer"/>
+<sub>BUILD · INTEGRATE · AUTOMATE · IMPROVE</sub>
 
 </div>
